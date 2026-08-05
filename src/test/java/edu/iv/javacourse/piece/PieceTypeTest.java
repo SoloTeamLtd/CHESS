@@ -18,12 +18,12 @@ public class PieceTypeTest {
 
     @ParameterizedTest
     @CsvSource({
-            "KING, K",
-            "QUEEN, Q",
-            "ROOK, R",
-            "KNIGHT, N",
-            "BISHOP, B",
-            "PAWN, P"
+            "KING, k",
+            "QUEEN, q",
+            "ROOK, r",
+            "KNIGHT, n",
+            "BISHOP, b",
+            "PAWN, p"
     })
     void shouldReturnCorrectPieceTypeCode(PieceType pieceType, String expectedPieceTypeCode) {
         assertThat(pieceType.getPieceTypeCode()).isEqualTo(expectedPieceTypeCode);

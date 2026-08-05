@@ -6,12 +6,12 @@ import lombok.Getter;
 @Getter
 @AllArgsConstructor
 public enum PieceType {
-    KING("K"),
-    QUEEN("Q"),
-    ROOK("R"),
-    KNIGHT("N"),
-    BISHOP("B"),
-    PAWN("P");
+    KING("k"),
+    QUEEN("q"),
+    ROOK("r"),
+    KNIGHT("n"),
+    BISHOP("b"),
+    PAWN("p");
 
     public final String pieceTypeCode;
 }
