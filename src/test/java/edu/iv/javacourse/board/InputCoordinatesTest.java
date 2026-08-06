@@ -9,7 +9,7 @@ import java.util.concurrent.TimeUnit;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-public class InputCoordinatesTest {
+class InputCoordinatesTest {
 /*
     @Test @Timeout(value = 500, unit = TimeUnit.MILLISECONDS)
     void shouldPastCorrectInput() {

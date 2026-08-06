@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-public class BoardFactoryTest {
+class BoardFactoryTest {
 /*
     @Test
     @DisplayName("Check default setup pieces")
